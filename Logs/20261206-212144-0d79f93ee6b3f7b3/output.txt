@@ -1,0 +1,56 @@
+=== #1 ===
+color 5
+ratatat 7
+rat 0
+told 0
+bee 0
+cartload 15
+Total: 27
+=== #2 ===
+Card 1
+CORAL 5
+Tractor 7
+Total: 13
+=== #3 ===
+aaaa 1
+abcdefg 14
+abcdefgh 0
+abc 0
+bbbb 0
+Total: 15
+=== #4 ===
+aaabbbc 7
+badge 5
+cafe 1
+Total: 13
+=== #5 ===
+TORR 1
+Total: 1
+=== #6 ===
+color 5
+ratatat 7
+rat 0
+told 0
+bee 0
+cartload 15
+Total: 27
+=== #7 ===
+Card 1
+CORAL 5
+Tractor 7
+Total: 13
+=== #8 ===
+aaaa 1
+abcdefg 14
+abcdefgh 0
+abc 0
+bbbb 0
+Total: 15
+=== #9 ===
+aaabbbc 7
+badge 5
+cafe 1
+Total: 13
+=== #10 ===
+TORR 1
+Total: 1

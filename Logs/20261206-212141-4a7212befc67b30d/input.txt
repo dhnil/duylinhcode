@@ -1,0 +1,28 @@
+=== #1 ===
+egg add
+=== #2 ===
+paper title
+=== #3 ===
+foo bar
+=== #4 ===
+show same
+=== #5 ===
+show seem
+=== #6 ===
+abb bba
+=== #7 ===
+ab aa
+=== #8 ===
+egg add
+=== #9 ===
+paper title
+=== #10 ===
+foo bar
+=== #11 ===
+show same
+=== #12 ===
+show seem
+=== #13 ===
+abb bba
+=== #14 ===
+ab aa

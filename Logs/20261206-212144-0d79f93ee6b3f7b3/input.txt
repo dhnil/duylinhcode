@@ -1,0 +1,76 @@
+=== #1 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #2 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #3 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #4 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #5 ===
+ACDLORT
+R
+1
+TORR
+=== #6 ===
+ACDLORT
+R
+6
+color
+ratatat
+rat
+told
+bee
+cartload
+=== #7 ===
+acdlort
+r
+3
+Card
+CORAL
+Tractor
+=== #8 ===
+ABCDEFG
+A
+5
+aaaa
+abcdefg
+abcdefgh
+abc
+bbbb
+=== #9 ===
+ABCDEFG
+A
+3
+aaabbbc
+badge
+cafe
+=== #10 ===
+ACDLORT
+R
+1
+TORR
